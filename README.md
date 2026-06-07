@@ -16,12 +16,6 @@ pnpm install
 pnpm dev
 ```
 
-测试：
-
-```bash
-pnpm test
-```
-
 ## 规则说明
 
 比较每一行时：
